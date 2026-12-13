@@ -57,10 +57,10 @@ export const SITE = {
   get legalLine() {
     return `${this.name} is a business name of ${this.legalName} (ABN ${this.abn})`
   },
-  phone: '0489 989 442',
+  phone: '0489 980 653',
   // International form for machine-readable data (schema.org), tel: and WhatsApp links.
-  phoneIntl: '+61 489 989 442',
-  phoneRaw: '61489989442',
+  phoneIntl: '+61 489 980 653',
+  phoneRaw: '61489980653',
   abn: '27 093 995 629',
   abnUrl: 'https://abr.business.gov.au/ABN/View?abn=27093995629',
   address: {

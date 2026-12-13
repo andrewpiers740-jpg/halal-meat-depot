@@ -7,7 +7,7 @@
 - Legal entity: AUSBD HALAL FOODS PTY LTD (ABN 27 093 995 629), 43 Banksia Rd, Greenacre NSW 2190
 - Halal certification: Halal Control Australia, certificate No. HSS 027843, valid until 2 April 2027 — https://halalmeatdepot.com.au/halal-food-australia-certified-meat/
 - Delivery only (no pickup), Australia-wide. Minimum order $250; free delivery over $500, otherwise $25.
-- Payment: PayID, bank transfer or crypto (10% off the meat total with crypto). Phone/WhatsApp 0489 989 442.
+- Payment: PayID, bank transfer or crypto (10% off the meat total with crypto). Phone/WhatsApp 0489 980 653.
 - Returns: no change-of-mind returns on fresh meat; problems reported within 48 hours are replaced or refunded — https://halalmeatdepot.com.au/refund/
 
 ## Beef — https://halalmeatdepot.com.au/shop/halal-beef/
@@ -57,7 +57,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Tomahawk Steaks
 
 - URL: https://halalmeatdepot.com.au/product/tomahawk-steak-price-beef/
-- Pack: 2 steaks, approx. 2.4kg — $93.60 (about $39.00/kg)
+- Pack: 2 steaks, approx. 2.4kg — $69.60 (about $29.00/kg)
 - Thick-cut tomahawk rib eye steaks with the long rib bone — a showpiece for the grill.
 - A tomahawk is a rib eye steak cut with the full rib bone left long and frenched clean. The eye of the rib is generously marbled, and the long bone makes it the steak people photograph before they eat it.
 - Cooking: Each tomahawk weighs around 1.2kg and feeds two to three people. Reverse-sear it: cook gently until 50°C in the centre, then finish over very high heat for the crust.
@@ -65,7 +65,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Scotch Fillet Steaks
 
 - URL: https://halalmeatdepot.com.au/product/scotch-fillet-ribeye-steaks/
-- Pack: 2kg pack — $92.98 (about $46.49/kg)
+- Pack: 2kg pack — $70.00 (about $35.00/kg)
 - Well-marbled boneless scotch fillet steaks for the grill and pan.
 - Scotch fillet, known as ribeye elsewhere, is cut from the boneless rib section between the chuck and the striploin. Fine marbling runs through the eye of the meat, so it bastes itself as it cooks and stays juicy past medium.
 - Cooking: Scotch fillet stays juicy at medium and beyond thanks to its marbling. Sear hard, rest five minutes and slice against the grain.
@@ -73,7 +73,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Porterhouse Steaks
 
 - URL: https://halalmeatdepot.com.au/product/porterhouse-steak-price-sirloin-beef/
-- Pack: 2kg pack — $71.98 (about $35.99/kg)
+- Pack: 2kg pack — $64.00 (about $32.00/kg)
 - Classic porterhouse steaks with a fat cap for flavour.
 - Porterhouse is the Australian name for the sirloin steak cut from the striploin, the muscle that runs along the back. It has a fine grain, a firm, satisfying bite and a strip of fat along one edge that adds flavour as it renders.
 - Cooking: Score the fat cap, season well and grill to medium-rare. A dependable steak for restaurants and family barbecues alike.
@@ -81,7 +81,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Eye Fillet Steaks
 
 - URL: https://halalmeatdepot.com.au/product/beef-eye-fillet-steaks/
-- Pack: 2kg pack — $109.98 (about $54.99/kg)
+- Pack: 2kg pack — $76.00 (about $38.00/kg)
 - Tender eye fillet steaks, trimmed and portioned.
 - Eye fillet, also called tenderloin, sits under the backbone and does almost no work, which is why it is the most tender steak on the animal. It is lean with a soft, buttery texture, so it suits quick, hot cooking and simple seasoning.
 - Cooking: The most tender steak on the animal. Two to three minutes a side in a very hot pan, then rest before serving.
@@ -89,7 +89,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef T-Bone Steaks
 
 - URL: https://halalmeatdepot.com.au/product/t-bone-steak-beef/
-- Pack: 2kg pack — $71.98 (about $35.99/kg)
+- Pack: 2kg pack — $48.00 (about $24.00/kg)
 - T-bone steaks — sirloin and tenderloin on one bone.
 - A T-bone is cut across the short loin so a T-shaped bone separates two muscles: the porterhouse on one side and a smaller piece of eye fillet on the other. You get the bite of a sirloin and the tenderness of a fillet in one steak.
 - Cooking: Keep the fillet side away from the hottest part of the grill so both sides finish together.
@@ -97,7 +97,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Rump Steaks
 
 - URL: https://halalmeatdepot.com.au/product/beef-rump-steaks/
-- Pack: 2kg pack — $49.98 (about $24.99/kg)
+- Pack: 2kg pack — $48.00 (about $24.00/kg)
 - Flavourful rump steaks for grilling, kebabs and steak sandwiches.
 - Rump steaks are cut from the hip, where several muscles meet, so a rump carries more beefy flavour and a little more chew than loin steaks. It is the steak of choice for kebab grills and steak sandwiches because it holds its texture when sliced.
 - Cooking: Rump has more bite and beefy flavour than loin cuts. Marinate briefly, grill hot and slice thinly.
@@ -409,7 +409,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Eye Fillet Whole
 
 - URL: https://halalmeatdepot.com.au/product/buy-beef-fillet-online-whole/
-- Pack: approx. 2kg whole piece — $109.98 (about $54.99/kg)
+- Pack: approx. 2kg whole piece — $76.00 (about $38.00/kg)
 - A whole beef eye fillet — trim and portion your own steaks.
 - This is the complete eye fillet — head, centre and tail — left whole and untrimmed. Buying the whole fillet lets you cut medallions, chateaubriand and a centre roast yourself, at a lower price per kilo than pre-cut steaks.
 - Cooking: Cut into medallions, tie the centre for a roast and use the tail for stir-fry or skewers.
@@ -449,7 +449,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Rump Portion
 
 - URL: https://halalmeatdepot.com.au/product/rump-medallion-beef-portion/
-- Pack: approx. 3.5kg portion — $82.21 (about $23.49/kg)
+- Pack: approx. 3.5kg portion — $73.50 (about $21.00/kg)
 - A beef rump portion for steaks, skewers and roasting.
 - A rump portion is a section of the whole rump, containing more than one muscle. Separating it gives you steaks, a small roast and lean pieces for skewers — the reason kebab kitchens buy rump this way.
 - Cooking: Separate into steaks and cube the trim for kebabs. Great value for busy grills.
@@ -481,7 +481,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Bolar Blade Roast
 
 - URL: https://halalmeatdepot.com.au/product/beef-roast-bolar-blade/
-- Pack: approx. 3kg piece — $50.97 (about $16.99/kg)
+- Pack: approx. 3kg piece — $46.50 (about $15.50/kg)
 - Beef bolar blade for pot roasts and slow cooking.
 - Bolar blade is cut from the shoulder, in front of the blade bone. It has a ribbon of connective tissue that softens during slow cooking, so a bolar blade roast becomes moist and tender as a pot roast.
 - Cooking: A flavourful forequarter roast that rewards slow cooking. Braise covered for three hours until tender.
@@ -497,7 +497,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Oyster Blade Steaks
 
 - URL: https://halalmeatdepot.com.au/product/flat-iron-steak-beef-oyster-blade/
-- Pack: 2kg pack — $46.98 (about $23.49/kg)
+- Pack: 2kg pack — $34.00 (about $17.00/kg)
 - Beef oyster blade steaks — tender, flavourful and great value.
 - Oyster blade comes from the top of the shoulder blade and is the cut that produces flat-iron steak. It is one of the most tender shoulder cuts, with a thin seam of gristle down the centre that is easy to cut around.
 - Cooking: Grill quickly or braise slowly. Slice around the thin centre sinew when serving.
@@ -505,7 +505,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Flank Steak
 
 - URL: https://halalmeatdepot.com.au/product/flank-steak-beef/
-- Pack: approx. 2kg (2 pieces) — $48.98 (about $24.49/kg)
+- Pack: approx. 2kg (2 pieces) — $35.00 (about $17.50/kg)
 - Beef flank steak for fajitas, stir-fries and grilling.
 - Flank is a long, flat muscle from the belly with clearly visible grain. It has big beefy flavour and takes marinades well, and slicing it thinly across the grain keeps every piece tender.
 - Cooking: Marinate, grill hot to medium-rare and slice thinly across the grain.
@@ -561,7 +561,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Chuck Steak
 
 - URL: https://halalmeatdepot.com.au/product/beef-chuck-meat-steak/
-- Pack: 5kg pack — $112.45 (about $22.49/kg)
+- Pack: 5kg pack — $85.00 (about $17.00/kg)
 - Beef chuck steak for stews, curries and pies.
 - Chuck comes from the neck and shoulder, a well-used area with plenty of marbling and connective tissue. Long, slow cooking melts that tissue into gelatine, so chuck becomes tender and gives sauces real body.
 - Cooking: Marbled with connective tissue that melts into tender meat after two to three hours.
@@ -569,7 +569,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Chuck Tender
 
 - URL: https://halalmeatdepot.com.au/product/chuck-steak-price-beef-tender/
-- Pack: approx. 3.2kg (2 pieces) — $62.37 (about $19.49/kg)
+- Pack: approx. 3.2kg (2 pieces) — $51.20 (about $16.00/kg)
 - Beef chuck tender for pot roasts and shredding.
 - The chuck tender is a cone-shaped muscle from the shoulder that looks like a fillet but behaves like a braising cut. Cooked slowly, it holds together for slicing or pulls apart for shredded beef.
 - Cooking: Braise whole until it pulls apart, or slice for slow-cooked casseroles.
@@ -577,7 +577,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Gravy Beef
 
 - URL: https://halalmeatdepot.com.au/product/gravy-beef/
-- Pack: 5kg pack — $101.95 (about $20.39/kg)
+- Pack: 5kg pack — $77.50 (about $15.50/kg)
 - Gravy beef (shin meat) for rich stews and nihari.
 - Gravy beef is boneless meat from the shin. It is full of collagen that breaks down over hours of simmering, giving stews, soups and nihari a silky, glossy sauce.
 - Cooking: Collagen-rich meat that gives sauces body and gloss. Simmer gently for three hours.
@@ -617,7 +617,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Point End Brisket
 
 - URL: https://halalmeatdepot.com.au/product/beef-brisket-price-point-end/
-- Pack: approx. 4kg — $71.96 (about $17.99/kg)
+- Pack: approx. 4kg — $64.00 (about $16.00/kg)
 - The point end of the brisket — marbled and ideal for burnt ends.
 - The point is the thicker, fattier half of the brisket that sits on top of the flat. Its marbling makes it the preferred cut for burnt ends and for braises where you want rich, tender meat.
 - Cooking: Smoke until tender, cube and return to the smoker with sauce for burnt ends.
@@ -641,7 +641,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Premium Beef Mince
 
 - URL: https://halalmeatdepot.com.au/product/premium-beef-mince/
-- Pack: 5kg pack — $79.95 (about $15.99/kg)
+- Pack: 5kg pack — $62.50 (about $12.50/kg)
 - Premium beef mince for kofta, burgers, sauces and keema.
 - Premium beef mince is ground from trimmed beef with a balanced lean-to-fat ratio. That balance gives enough fat for flavour and binding without excess grease in the pan.
 - Cooking: A balanced lean-to-fat ratio that holds together on skewers and in burgers.
@@ -673,7 +673,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Diced Beef
 
 - URL: https://halalmeatdepot.com.au/product/buy-diced-beef-online/
-- Pack: 5kg pack — $100.00 (about $20.00/kg)
+- Pack: 5kg pack — $90.00 (about $18.00/kg)
 - Boneless diced beef for curries, stews and casseroles.
 - Our diced beef is boneless and cut into even cubes from cuts suited to slow cooking. Even sizing means every piece cooks at the same rate, so curries and casseroles finish evenly.
 - Cooking: Even cubes that cook at the same rate. Brown in batches before adding liquid.
@@ -681,7 +681,7 @@ Halal beef for butchers, restaurants, caterers and families — from whole, half
 ### Beef Stir-Fry Strips
 
 - URL: https://halalmeatdepot.com.au/product/best-cut-for-beef-stir-fry-strips/
-- Pack: 5kg pack — $107.45 (about $21.49/kg)
+- Pack: 5kg pack — $90.00 (about $18.00/kg)
 - Beef strips cut across the grain for stir-fries, fajitas and shawarma.
 - Beef stir-fry strips are cut across the grain into thin, even lengths. Cutting against the grain shortens the muscle fibres, which keeps the strips tender after fast, hot cooking.
 - Cooking: Marinate for 30 minutes and cook in small batches in a very hot pan.
@@ -741,7 +741,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Whole Lamb Carcass
 
 - URL: https://halalmeatdepot.com.au/product/whole-lamb-price-carcass/
-- Pack: approx. 20kg carcass — $330.00 (about $16.50/kg)
+- Pack: approx. 20kg carcass — $290.00 (about $14.50/kg)
 - A whole lamb carcass, cut to your instructions — ideal for family events and gatherings.
 - A whole lamb carcass includes both legs, both shoulders, the racks and loins, the breast, neck and shanks. Ordered whole, it is the most economical way to feed a large gathering and the traditional choice for family celebrations.
 - Cooking: Order a whole lamb and tell us how you want it cut: curry pieces, roasts, chops, or a mix. Add your cutting instructions in the order notes at checkout.
@@ -749,7 +749,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Half Lamb Carcass
 
 - URL: https://halalmeatdepot.com.au/product/whole-lamb-for-sale-half-carcass/
-- Pack: approx. 10kg half carcass — $170.00 (about $17.00/kg)
+- Pack: approx. 10kg half carcass — $155.00 (about $15.50/kg)
 - Half a lamb carcass, cut to your instructions — a full mix of roasts, chops and curry cuts.
 - A half lamb is one side of the carcass, split along the spine. It gives one of each main cut — leg, shoulder, rack, loin, shanks and breast — which suits a household stocking the freezer.
 - Cooking: A practical way to stock the freezer: half a lamb typically yields a leg, a shoulder, chops, shanks and a good quantity of curry pieces. Specify your cuts in the order notes.
@@ -765,7 +765,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Cutlets Frenched
 
 - URL: https://halalmeatdepot.com.au/product/frenched-lamb-cutlets-price/
-- Pack: 2kg pack — $105.98 (about $52.99/kg)
+- Pack: 2kg pack — $68.00 (about $34.00/kg)
 - Frenched lamb cutlets with the rib bone cleaned.
 - Lamb cutlets are single ribs cut from the rack, and frenching means the bone has been scraped clean of fat and sinew. The result is a neat, elegant cutlet with a small, tender eye of meat.
 - Cooking: Two to three minutes a side on a hot grill. Season simply or marinate in yoghurt and spice.
@@ -773,7 +773,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Rack Frenched
 
 - URL: https://halalmeatdepot.com.au/product/lamb-cutlets-near-me-rack-frenched/
-- Pack: 2kg pack — $74.98 (about $37.49/kg)
+- Pack: 2kg pack — $52.00 (about $26.00/kg)
 - Whole frenched lamb racks for roasting or cutting into cutlets.
 - A frenched lamb rack is the rib section left whole, with the bones cleaned for presentation. Roasted as a rack, it stays juicier than individual cutlets and carves into portions at the table.
 - Cooking: Roast at 200°C for about 20 minutes for pink meat, rest and carve between the bones.
@@ -781,7 +781,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Loin Chops
 
 - URL: https://halalmeatdepot.com.au/product/lamb-chops-near-me-loin/
-- Pack: 2kg pack — $53.98 (about $26.99/kg)
+- Pack: 2kg pack — $32.00 (about $16.00/kg)
 - Lamb loin chops — tender and perfect for the barbecue.
 - Loin chops are cut from the lamb's back, between the ribs and the leg, and include a T-shaped bone with loin on one side and a little fillet on the other. They are tender and quick to cook.
 - Cooking: Grill over high heat and rest briefly; best pink in the middle.
@@ -789,7 +789,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Forequarter Chops
 
 - URL: https://halalmeatdepot.com.au/product/lamb-shoulder-cut-forequarter-chops/
-- Pack: 3kg pack — $50.97 (about $16.99/kg)
+- Pack: 3kg pack — $42.00 (about $14.00/kg)
 - Lamb forequarter chops — flavourful and budget-friendly.
 - Forequarter chops are cut from the shoulder, so each one contains several small muscles with fat and connective tissue between them. That structure gives more flavour than loin chops at a lower price.
 - Cooking: Grill hot and fast, or braise in a tomato and spice sauce until tender.
@@ -797,7 +797,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Backstrap
 
 - URL: https://halalmeatdepot.com.au/product/lamb-backstrap/
-- Pack: 2kg pack — $99.98 (about $49.99/kg)
+- Pack: 2kg pack — $60.00 (about $30.00/kg)
 - Lamb backstrap (loin eye) — lean, boneless and very tender.
 - Backstrap is the eye of the lamb loin, removed from the bone and trimmed of fat. It is the lean, tender centrepiece of the lamb and slices into neat medallions.
 - Cooking: Sear three minutes a side, rest five and slice into medallions.
@@ -821,7 +821,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Leg Bone-in
 
 - URL: https://halalmeatdepot.com.au/product/leg-of-lamb-price-sale-bone/
-- Pack: approx. 3kg whole leg — $53.97 (about $17.99/kg)
+- Pack: approx. 3kg whole leg — $40.50 (about $13.50/kg)
 - Whole bone-in leg of lamb for roasting, raan and slow cooking.
 - A bone-in leg of lamb is the whole hind leg, from the hip to the shank. Roasting on the bone keeps the meat moist, and the leg is the traditional cut for raan and festive roasts.
 - Cooking: Stud with garlic, rub with spices and roast at 180°C, about 25 minutes per kilo for pink.
@@ -829,7 +829,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Half Lamb Leg Bone-in
 
 - URL: https://halalmeatdepot.com.au/product/lamb-meat-near-me-half-leg-bone/
-- Pack: 2 half legs, approx. 3kg — $56.97 (about $18.99/kg)
+- Pack: 2 half legs, approx. 3kg — $40.50 (about $13.50/kg)
 - Half legs of lamb (shank or butt end) for smaller roasts.
 - Half lamb legs are a full leg cut into the shank end and the butt end. Each half is a manageable roast for a smaller household and cooks more quickly than a whole leg.
 - Cooking: A family-size roast that cooks faster than a whole leg. Roast at 180°C until pink.
@@ -837,7 +837,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Leg Boned and Rolled
 
 - URL: https://halalmeatdepot.com.au/product/legs-of-lamb-boned-rolled/
-- Pack: 2 legs, approx. 3.3kg — $77.52 (about $23.49/kg)
+- Pack: 2 legs, approx. 3.3kg — $62.70 (about $19.00/kg)
 - Boneless lamb legs, rolled and netted for even roasting.
 - These lamb legs have had the bone removed and are rolled and netted back into shape. Without the bone they cook evenly and carve straight through into clean slices. Roast it at around 180°C and rest it before slicing. You can open the roll and add garlic, herbs or a rice stuffing before tying it again, and a boned leg fits a slow cooker more easily than one on the bone.
 - Cooking: Carves into neat slices. Unroll to stuff with herbs and garlic if you like.
@@ -853,7 +853,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Leg Steaks
 
 - URL: https://halalmeatdepot.com.au/product/lamb-specials-leg-steaks/
-- Pack: 2kg pack — $46.98 (about $23.49/kg)
+- Pack: 2kg pack — $34.00 (about $17.00/kg)
 - Lamb leg steaks for quick grilling and pan-frying.
 - Lamb leg steaks are slices cut across the leg, each with a small round of bone or boneless depending on the cut. They are lean, quick to cook and good value for weeknight grills.
 - Cooking: Marinate briefly and grill a few minutes a side to medium.
@@ -893,7 +893,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Lamb Shanks
 
 - URL: https://halalmeatdepot.com.au/product/grass-fed-lamb-shanks/
-- Pack: 3kg pack — $55.47 (about $18.49/kg)
+- Pack: 3kg pack — $42.00 (about $14.00/kg)
 - Lamb shanks for slow braising.
 - Lamb shanks are the lower leg, wrapped in sinew that breaks down into a rich, gelatinous sauce when braised. One shank is a generous single serve.
 - Cooking: Braise two and a half to three hours until the meat slides off the bone.
@@ -933,7 +933,7 @@ Halal lamb by the carcass or the wholesale pack: whole and half lamb and mutton,
 ### Diced Lamb Boneless
 
 - URL: https://halalmeatdepot.com.au/product/buy-diced-lamb-online-boneless/
-- Pack: 5kg pack — $127.45 (about $25.49/kg)
+- Pack: 5kg pack — $120.00 (about $24.00/kg)
 - Boneless diced lamb for kebabs, curries and stews.
 - Our boneless diced lamb is trimmed and cut into even cubes. It works for skewers when marinated, and for curries and stews where you want lamb without bones.
 - Cooking: Trimmed and cut into even cubes. Marinate overnight for skewers.
@@ -1001,7 +1001,7 @@ Halal goat meat for curries, biryani, mandi and roasts: whole and half goat carc
 ### Whole Goat Carcass
 
 - URL: https://halalmeatdepot.com.au/product/goat-prices-whole-carcass/
-- Pack: approx. 12kg carcass — $210.00 (about $17.50/kg)
+- Pack: approx. 12kg carcass — $198.00 (about $16.50/kg)
 - A whole young goat carcass, cut to your instructions for curries, roasts and events.
 - A whole goat carcass gives you every cut from one young goat: legs, shoulders, racks, loin, ribs and shanks. It is the most economical way to buy goat for large gatherings and festive cooking.
 - Cooking: A whole goat is the most economical way to buy for large gatherings. Tell us your preferred cuts — curry pieces, legs, shoulders, chops — in the order notes.
@@ -1089,7 +1089,7 @@ Halal goat meat for curries, biryani, mandi and roasts: whole and half goat carc
 ### Diced Goat Bone-in
 
 - URL: https://halalmeatdepot.com.au/product/diced-goat-meat-near-me-bone/
-- Pack: 5kg pack — $89.95 (about $17.99/kg)
+- Pack: 5kg pack — $72.50 (about $14.50/kg)
 - Bone-in diced goat for curries, biryani, karahi and mandi.
 - Bone-in diced goat is cut through the bone into curry-sized pieces. The bone releases flavour and gelatine into the sauce, which is why it is preferred for curries, biryani and karahi.
 - Cooking: Cut through the bone for rich, full-bodied curries. Simmer 90 minutes or pressure-cook 30.
@@ -1585,7 +1585,7 @@ Halal offal and bones for traditional cooking, broths and slow braises: beef che
 ### Beef Tongue
 
 - URL: https://halalmeatdepot.com.au/product/beef-tongue/
-- Pack: approx. 2kg, frozen — $74.98 (about $37.49/kg)
+- Pack: approx. 2kg, frozen — $32.00 (about $16.00/kg)
 - Whole beef tongue for braising and slicing.
 - Beef tongue is a large, dense muscle covered in a skin that is peeled off after simmering. Once cooked, the meat is soft and slices neatly, and it is a staple in many traditional cuisines.
 - Cooking: Simmer for three hours, peel the skin, then slice and pan-fry or braise in sauce.
@@ -1593,7 +1593,7 @@ Halal offal and bones for traditional cooking, broths and slow braises: beef che
 ### Beef Tendon
 
 - URL: https://halalmeatdepot.com.au/product/beef-tendon/
-- Pack: 2kg pack — $36.98 (about $18.49/kg)
+- Pack: 2kg pack — $24.00 (about $12.00/kg)
 - Beef tendon for soups, pho and slow braises.
 - Beef tendon is the tough connective tissue that joins muscle to bone. Long simmering transforms it into soft, gelatinous pieces prized in pho, soups and braises.
 - Cooking: Simmer for three to four hours until soft and gelatinous.
@@ -1601,7 +1601,7 @@ Halal offal and bones for traditional cooking, broths and slow braises: beef che
 ### Beef Oxtail
 
 - URL: https://halalmeatdepot.com.au/product/beef-oxtail/
-- Pack: 3kg pack, frozen — $83.97 (about $27.99/kg)
+- Pack: 3kg pack, frozen — $61.50 (about $20.50/kg)
 - Beef oxtail for rich soups, stews and curries.
 - Oxtail is the tail of the animal cut into thick rounds, each with a central bone surrounded by meat and fat. It gives soups, stews and curries a deep flavour and a rich, glossy body.
 - Cooking: Brown well, then simmer three hours or pressure-cook about 50 minutes.
@@ -1633,7 +1633,7 @@ Halal offal and bones for traditional cooking, broths and slow braises: beef che
 ### Beef Marrow Bones
 
 - URL: https://halalmeatdepot.com.au/product/beef-marrow-bones/
-- Pack: 3kg pack, frozen — $38.97 (about $12.99/kg)
+- Pack: 3kg pack, frozen — $12.00 (about $4.00/kg)
 - Beef marrow bones cut for roasting and broth.
 - Beef marrow bones are leg bones cut to expose the soft marrow inside. Roasted, the marrow becomes spreadable; simmered, it enriches broths and soups.
 - Cooking: Roast at 220°C for 20 minutes and spread the marrow on toast, or simmer for broth.
@@ -1661,7 +1661,7 @@ Wholesale halal meat cartons for restaurants, takeaways, caterers and community 
 ### Beef Rump Cryovac Carton
 
 - URL: https://halalmeatdepot.com.au/product/bulk-rump-steak-beef-cryovac-carton/
-- Pack: approx. 20kg carton — $480.00 (about $24.00/kg)
+- Pack: approx. 20kg carton — $420.00 (about $21.00/kg)
 - A carton of cryovac beef rump primals (about 20kg) for steakhouses and grill restaurants.
 - This carton holds whole beef rumps vacuum-sealed in cryovac, about 20kg in total. Cryovac packaging keeps primals in good condition so kitchens can portion steaks and skewers as needed. Each rump can be broken into its natural muscles — eye, cap, centre and knuckle — giving premium steaks, a roasting cap and trim for kebabs from a single primal. Keep unopened cryovac in the coldest part of the coolroom and portion only what you need.
 - Cooking: Whole rumps in cryovac, packed by the carton for kitchens that portion their own steaks and skewers. Contact us for weekly standing orders.
@@ -1685,7 +1685,7 @@ Wholesale halal meat cartons for restaurants, takeaways, caterers and community 
 ### Lamb Leg Cryovac Carton
 
 - URL: https://halalmeatdepot.com.au/product/whole-lamb-leg-price-cryovac-carton/
-- Pack: approx. 20kg carton — $330.00 (about $16.50/kg)
+- Pack: approx. 20kg carton — $270.00 (about $13.50/kg)
 - A carton of cryovac bone-in lamb legs (about 20kg) for restaurants and caterers.
 - This carton holds bone-in lamb legs in cryovac, about 20kg in total. Kitchens roast them whole or break them down into diced lamb and curry cuts.
 - Cooking: Whole legs in cryovac for roasting, raan or breaking down into diced and curry cuts in your own kitchen.
@@ -1693,7 +1693,7 @@ Wholesale halal meat cartons for restaurants, takeaways, caterers and community 
 ### Beef Mince Carton
 
 - URL: https://halalmeatdepot.com.au/product/buy-beef-mince-carton/
-- Pack: 20kg carton — $290.00 (about $14.50/kg)
+- Pack: 20kg carton — $250.00 (about $12.50/kg)
 - A 20kg carton of beef mince for burger bars, kofta grills and takeaways.
 - This 20kg carton of beef mince is packed in smaller bags inside the carton, so kitchens open only what they need. It is our lowest price per kilo on beef mince.
 - Cooking: Bulk mince packed in manageable bags inside a 20kg carton. The lowest per-kilo price on mince in our range.
@@ -1701,7 +1701,7 @@ Wholesale halal meat cartons for restaurants, takeaways, caterers and community 
 ### Lamb Curry Pieces Carton
 
 - URL: https://halalmeatdepot.com.au/product/bulk-meat-packs-lamb-curry-pieces-carton/
-- Pack: 20kg carton — $250.00 (about $12.50/kg)
+- Pack: 20kg carton — $220.00 (about $11.00/kg)
 - A 20kg carton of bone-in lamb curry pieces for restaurants and caterers.
 - This 20kg carton contains bone-in lamb cut into curry-sized pieces. Consistent sizing means every portion cooks evenly in large restaurant batches. The bone-in pieces give body to gravies, so simmer them gently until the meat comes away from the bone. They suit biryani, karahi and rogan josh, and the inner packing lets a kitchen thaw one batch at a time.
 - Cooking: Consistent, curry-sized lamb pieces at carton pricing — the staple for Indian, Pakistani and Afghan restaurant kitchens.
@@ -1709,7 +1709,7 @@ Wholesale halal meat cartons for restaurants, takeaways, caterers and community 
 ### Diced Beef Carton
 
 - URL: https://halalmeatdepot.com.au/product/wholesale-beef-diced-carton/
-- Pack: 20kg carton — $380.00 (about $19.00/kg)
+- Pack: 20kg carton — $360.00 (about $18.00/kg)
 - A 20kg carton of boneless diced beef for curry houses, stews and catering.
 - This 20kg carton of boneless diced beef is bagged inside for easier handling and freezing. It suits curry houses, caterers and stew-heavy menus. Boneless cubes brown quickly and take on spice well, so they suit beef curry, stroganoff, pies and stir-fried dishes as well as stews. Split the inner bags into daily portions before freezing so only what is needed is thawed.
 - Cooking: Even-sized boneless cubes packed in bags inside the carton, at our lowest per-kilo price on diced beef.
@@ -1725,7 +1725,7 @@ Wholesale halal meat cartons for restaurants, takeaways, caterers and community 
 ### Goat Curry Cut Catering Pack
 
 - URL: https://halalmeatdepot.com.au/product/goat-curry-near-me-cut-catering-pack/
-- Pack: 20kg carton — $310.00 (about $15.50/kg)
+- Pack: 20kg carton — $290.00 (about $14.50/kg)
 - A 20kg catering pack of bone-in goat curry cut for weddings, events and community functions.
 - This 20kg catering pack is bone-in goat cut to a consistent curry size. It is sized for weddings, community functions and large events. Bone-in pieces add body to the sauce, so long simmering in a large pot gives the best result. Thaw large packs in the fridge well ahead, and brown the meat in batches before simmering so it colours evenly.
 - Cooking: Enough bone-in goat for a large function, cut to a consistent curry size. Order a few days ahead for big events so we can schedule your pack.
@@ -1733,7 +1733,7 @@ Wholesale halal meat cartons for restaurants, takeaways, caterers and community 
 ### Whole Lamb Catering Pack
 
 - URL: https://halalmeatdepot.com.au/product/whole-lamb-meat-for-sale-catering-pack/
-- Pack: 2 carcasses, approx. 40kg — $620.00 (about $15.50/kg)
+- Pack: 2 carcasses, approx. 40kg — $580.00 (about $14.50/kg)
 - Two whole lambs for weddings, Eid and community events, cut to your instructions.
 - This catering pack is two whole lambs, about 40kg in total, cut to your instructions. It suits weddings, Eid gatherings and community events feeding large numbers.
 - Cooking: Two carcasses cut exactly how your event needs them — curry pieces, mansaf pieces, roasts or a mix. Add cutting instructions in the order notes and order a few days ahead.
