@@ -516,6 +516,18 @@ const ard = {
 write(pub('.well-known/ard.json'), ard)
 write(pub('.well-known/ai-catalog.json'), ard)
 
+// RFC 9116 security.txt (owner-approved 2026-12-13). Expires is regenerated on every build
+// (~11 months ahead) so it never goes stale; Contact is the shop's existing email.
+const securityExpires = new Date(Date.now() + 330 * 24 * 60 * 60 * 1000).toISOString().replace(/\.\d{3}Z$/, 'Z')
+write(
+  pub('.well-known/security.txt'),
+  `Contact: mailto:${SITE.email}
+Expires: ${securityExpires}
+Preferred-Languages: en
+Canonical: ${U}/.well-known/security.txt
+`
+)
+
 // ── Personal Agent Protocol (Poppy) — website-only declaration ───────────
 // No agent sign-in or company agent is offered, so this declares the public website only (no auth).
 write(pub('.well-known/poppy.json'), {
