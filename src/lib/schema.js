@@ -103,6 +103,15 @@ export function skuOf(id) {
 export function productSchema(p) {
   const cat = CATEGORIES.find((c) => c.slug === p.cat)
   const priceValidUntil = `${new Date().getFullYear() + 1}-12-31`
+  // The prices on the page are current as of the build, so the offer is valid from the build date.
+  const validFrom = new Date().toISOString().slice(0, 10)
+  const shipping = shippingDetailsSchema()
+  const returnPolicy = {
+    '@type': 'MerchantReturnPolicy',
+    applicableCountry: 'AU',
+    returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+    url: `${SITE.url}/refund/`,
+  }
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -125,25 +134,17 @@ export function productSchema(p) {
       url: `${SITE.url}/product/${p.slug}/`,
       price: (size ? size.price : p.price).toFixed(2),
       priceCurrency: SITE.currency,
+      validFrom,
       priceValidUntil,
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',
       seller: { '@id': `${SITE.url}/#organization` },
-      // Shipping and return terms are identical for every size, so only the default-size offer carries them
-      // (the full shipping block is ~8KB; repeating it for every weight made product pages ~50KB heavier).
-      ...(size && !size.isDefault
-        ? {}
-        : {
-            shippingDetails: shippingDetailsSchema(),
-            // Mirrors the published Refund & Returns Policy: no change-of-mind returns on fresh meat
-            // (faulty/incorrect items are replaced or refunded under the ACL — see /refund/).
-            hasMerchantReturnPolicy: {
-              '@type': 'MerchantReturnPolicy',
-              applicableCountry: 'AU',
-              returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
-              url: `${SITE.url}/refund/`,
-            },
-          }),
+      // Every weight option carries the same shipping and return terms (2026-12-16: Search Console flagged the
+      // non-default sizes as missing shippingDetails / hasMerchantReturnPolicy; the repeated block gzips to almost nothing).
+      shippingDetails: shipping,
+      // Mirrors the published Refund & Returns Policy: no change-of-mind returns on fresh meat
+      // (faulty/incorrect items are replaced or refunded under the ACL — see /refund/).
+      hasMerchantReturnPolicy: returnPolicy,
     }
   }
 }
