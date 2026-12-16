@@ -90,6 +90,16 @@ export function breadcrumbSchema(crumbs) {
   }
 }
 
+// Google's Product `sku` must be 1-50 characters (Search Console merchant listings, 2026-12-16). Long slugs are cut
+// to 41 characters plus "-" and a 7-character hash of the full id, so every sku stays unique and stable.
+// Skus that already fit are returned unchanged.
+function skuOf(id) {
+  if (id.length <= 50) return id
+  let h = 5381
+  for (let i = 0; i < id.length; i++) h = ((h * 33) ^ id.charCodeAt(i)) >>> 0
+  return `${id.slice(0, 41)}-${h.toString(36).padStart(7, '0')}`
+}
+
 export function productSchema(p) {
   const cat = CATEGORIES.find((c) => c.slug === p.cat)
   const priceValidUntil = `${new Date().getFullYear() + 1}-12-31`
@@ -99,7 +109,7 @@ export function productSchema(p) {
     name: p.name,
     description: `${p.short} ${p.desc}`,
     image: p.images.map((img) => imageObject(`${SITE.url}/images/products/${img}`, productImageSeo(p))),
-    sku: p.slug,
+    sku: skuOf(p.slug),
     // Keyword data: the product's focus keyword plus its supporting keywords (src/config/product-keywords.js).
     keywords: [p.focus, ...(PRODUCT_KEYWORDS[p.imageSlug] || []).map((k) => k.kw)].join(', '),
     category: cat?.name,
@@ -111,7 +121,7 @@ export function productSchema(p) {
   function offerFor(size) {
     return {
       '@type': 'Offer',
-      ...(size ? { name: `${p.name} (approx. ${size.kg}kg)`, sku: `${p.slug}~${size.id}` } : {}),
+      ...(size ? { name: `${p.name} (approx. ${size.kg}kg)`, sku: skuOf(`${p.slug}~${size.id}`) } : {}),
       url: `${SITE.url}/product/${p.slug}/`,
       price: (size ? size.price : p.price).toFixed(2),
       priceCurrency: SITE.currency,
