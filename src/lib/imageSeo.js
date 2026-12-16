@@ -33,8 +33,21 @@ export function categoryImageSeo(c) {
 }
 
 // ImageObject for JSON-LD (Product.image, WebPage.primaryImageOfPage, …).
+// Image metadata (Search Console, 2026-12-16): every image is one of the site's own photos, so `creator` and
+// `copyrightNotice` default to the business. Undefined values in `extra` are ignored (they must not blank a default).
 export function imageObject(url, seo, extra = {}) {
-  return { '@type': 'ImageObject', url, contentUrl: url, name: seo.title, caption: seo.caption, description: seo.description, ...extra }
+  const given = Object.fromEntries(Object.entries(extra).filter(([, v]) => v !== undefined))
+  return {
+    '@type': 'ImageObject',
+    url,
+    contentUrl: url,
+    name: seo.title,
+    caption: seo.caption,
+    description: seo.description,
+    creator: { '@type': 'Organization', name: SITE.name, url: `${SITE.url}/` },
+    copyrightNotice: `© ${new Date().getFullYear()} ${SITE.name}`,
+    ...given,
+  }
 }
 
 // Blog post photos (owner request 2026-10-16): four openly licensed photos per post, credited in the caption.
