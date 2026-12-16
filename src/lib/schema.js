@@ -93,7 +93,7 @@ export function breadcrumbSchema(crumbs) {
 // Google's Product `sku` must be 1-50 characters (Search Console merchant listings, 2026-12-16). Long slugs are cut
 // to 41 characters plus "-" and a 7-character hash of the full id, so every sku stays unique and stable.
 // Skus that already fit are returned unchanged.
-function skuOf(id) {
+export function skuOf(id) {
   if (id.length <= 50) return id
   let h = 5381
   for (let i = 0; i < id.length; i++) h = ((h * 33) ^ id.charCodeAt(i)) >>> 0
