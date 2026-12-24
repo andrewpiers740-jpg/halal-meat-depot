@@ -31,6 +31,8 @@ export async function GET(request) {
       'Accept-Query': 'text/plain',
       'Access-Control-Allow-Origin': '*',
       'Cache-Control': 'public, max-age=300',
+      // For agents, not a search result: Google crawled the {query} template URL itself (Search Console, 2026-12-24).
+      'X-Robots-Tag': 'noindex',
     },
   })
 }

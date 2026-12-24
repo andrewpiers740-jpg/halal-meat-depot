@@ -367,7 +367,8 @@ export const POSTS = [
 // The 58 new v4 posts (2026-11-02) use the site's own product images, so they are added after the photo mapping.
 POSTS.push(...buildNewPostsV4(NEW_POST_IMAGES))
 
-export const postBySlug = (slug) => POSTS.find((x) => x.slug === slug || x.prevSlug === slug)
+// An empty slug must not match: posts without a prevSlug have it undefined.
+export const postBySlug = (slug) => (slug ? POSTS.find((x) => x.slug === slug || x.prevSlug === slug) : undefined)
 
 // FAQ answers: direct answer first (AEO), 40–60 words where possible.
 export const FAQS = [

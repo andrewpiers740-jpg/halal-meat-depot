@@ -48,15 +48,20 @@ export const TOPICS = [
   },
 ]
 
+// Topic lists hold a post's slug at the time it was added. Posts later moved to keyword URLs keep the old one in
+// `prevSlug`, so match on both (2026-12-24: matching `slug` only had dropped 71 posts out of their topics).
+const has = (list, p) => list.includes(p.slug) || Boolean(p.prevSlug && list.includes(p.prevSlug))
+export const topicPosts = (topic, posts) => topic.slugs.map((s) => posts.find((p) => p.slug === s || p.prevSlug === s)).filter((p, i, a) => p && a.indexOf(p) === i)
+
 // Related posts for a post page: same-topic posts first, ranked by shared words in slug and focus keyword.
 const STOP = new Set(['and', 'the', 'for', 'with', 'how', 'to', 'a', 'of', 'in', 'do', 'you', 'recipe', 'recipes', 'guide', 'best', 'vs'])
 const words = (p) => new Set(`${p.slug} ${p.kw}`.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w)))
 // Posts that had a single inbound link (Semrush audit 2026-11-03): surface them first in same-topic related lists.
-const UNDERLINKED = new Set(['bulk-beef', 'curry-sausages-recipe', 'gyudon-beef-donburi-recipe', 'healthy-mince-recipes', 'oxtail-soup', 'dish-biryani-beef'])
+const UNDERLINKED = ['bulk-beef', 'curry-sausages-recipe', 'gyudon-beef-donburi-recipe', 'healthy-mince-recipes', 'oxtail-soup', 'dish-biryani-beef']
 export function relatedPosts(post, posts, n = 4) {
-  const topic = TOPICS.find((t) => t.slugs.includes(post.slug))
+  const topic = TOPICS.find((t) => has(t.slugs, post))
   const mine = words(post)
-  const score = (p) => [...words(p)].filter((w) => mine.has(w)).length * 2 + (topic?.slugs.includes(p.slug) ? (UNDERLINKED.has(p.slug) ? 12 : 3) : 0)
+  const score = (p) => [...words(p)].filter((w) => mine.has(w)).length * 2 + (topic && has(topic.slugs, p) ? (has(UNDERLINKED, p) ? 12 : 3) : 0)
   const self = posts.findIndex((p) => p.slug === post.slug)
   // Ties go to the nearest posts in list order, so every post gets linked from somewhere.
   return posts

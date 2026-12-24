@@ -12,6 +12,7 @@ import { hasRealPhoto } from '@/lib/photos'
 import { productImageSeo } from '@/lib/imageSeo'
 import { productContent } from '@/lib/productContent'
 import { productGuide } from '@/lib/productGuide'
+import { featuredGuides } from '@/lib/featuredGuides'
 import RichText from '@/components/RichText'
 import { SITE, PRODUCTS, productBySlug, categoryBySlug, containsExact, powerWordCount, postBySlug } from '@/config/site'
 import { productSchema, faqSchema } from '@/lib/schema'
@@ -96,7 +97,8 @@ export default async function ProductPage({ params }) {
   const related = [...new Set([1, -1, 4].map((d) => siblings[(at + d + siblings.length) % siblings.length]))].filter((x) => x && x.slug !== p.slug).slice(0, 3)
   // GUIDE_BY_PRODUCT is keyed by the product's earlier URL slug, which now lives in oldSlug / prevSlugs.
   const guideFor = [p.slug, p.oldSlug, p.imageSlug, ...p.prevSlugs].map((s) => GUIDE_BY_PRODUCT[s]).find(Boolean)
-  const guides = [...new Set([guideFor, GUIDE_BY_CAT[p.cat] || 'halal-meat-australia-certification'])].map(postBySlug).filter(Boolean)
+  // Plus up to two recipes that use this product (lib/featuredGuides.js).
+  const guides = [...new Set([...[guideFor, GUIDE_BY_CAT[p.cat] || 'halal-meat-australia-certification'].filter(Boolean).map(postBySlug), ...featuredGuides(p.slug)])].filter(Boolean)
   const img = productImageSeo(p)
   const copy = productContent(p)
   const more = productGuide(p)

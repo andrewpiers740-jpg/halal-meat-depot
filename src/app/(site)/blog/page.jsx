@@ -4,7 +4,7 @@ import PostThumb from '@/components/PostThumb'
 import KeywordNotes from '@/components/KeywordNotes'
 import { POSTS } from '@/config/site'
 import { pageMeta } from '@/lib/meta'
-import { TOPICS } from '@/config/blog-topics'
+import { TOPICS, topicPosts } from '@/config/blog-topics'
 
 export const metadata = pageMeta({
   title: 'Beef Meals & Easy Halal Recipes | HMD Blog',
@@ -36,10 +36,10 @@ function PostCard({ p }) {
 }
 
 export default function BlogIndex() {
-  const bySlug = Object.fromEntries(POSTS.map((p) => [p.slug, p]))
-  const listed = new Set(TOPICS.flatMap((t) => t.slugs))
+  const topics = TOPICS.map((t) => ({ ...t, posts: topicPosts(t, POSTS) }))
+  const listed = new Set(topics.flatMap((t) => t.posts.map((p) => p.slug)))
   const groups = [
-    ...TOPICS.map((t) => ({ ...t, posts: t.slugs.map((s) => bySlug[s]).filter(Boolean) })),
+    ...topics,
     { title: 'More guides', intro: '', posts: POSTS.filter((p) => !listed.has(p.slug)).sort((a, b) => b.date.localeCompare(a.date)) },
   ].filter((g) => g.posts.length)
   return (
