@@ -21,6 +21,7 @@ export default function SupportChat({ siteName, whatsapp, phoneIntl, phoneDispla
   const [open, setOpen] = useState(false)
   const [pick, setPick] = useState(null)
   const [tawkReady, setTawkReady] = useState(false)
+  const [online, setOnline] = useState(false) // the green dot shows only while tawk.to reports "online"
 
   useEffect(() => {
     if (isAdmin || !tawk?.propertyId) return undefined
@@ -32,9 +33,18 @@ export default function SupportChat({ siteName, whatsapp, phoneIntl, phoneDispla
         /* ignore */
       }
     }
+    const ready = () => {
+      setTawkReady(true)
+      try {
+        setOnline(window.Tawk_API.getStatus() === 'online')
+      } catch {
+        /* stay offline */
+      }
+    }
     // Already loaded (e.g. the visitor navigated between pages): just reflect it.
     if (window.Tawk_API && window.Tawk_API.hideWidget && document.querySelector(`script[src="${src}"]`)) {
-      setTawkReady(true)
+      window.Tawk_API.onStatusChange = (status) => setOnline(status === 'online')
+      ready()
       return undefined
     }
     if (document.querySelector(`script[src="${src}"]`)) return undefined
@@ -43,8 +53,9 @@ export default function SupportChat({ siteName, whatsapp, phoneIntl, phoneDispla
     window.Tawk_API.onBeforeLoad = hide
     window.Tawk_API.onLoad = () => {
       hide()
-      setTawkReady(true)
+      ready()
     }
+    window.Tawk_API.onStatusChange = (status) => setOnline(status === 'online')
     window.Tawk_API.onChatMaximized = () => setOpen(false)
     window.Tawk_API.onChatMinimized = hide
 
@@ -99,7 +110,7 @@ export default function SupportChat({ siteName, whatsapp, phoneIntl, phoneDispla
   }
 
   return (
-    <div className="sc">
+    <div className={open ? 'sc sc--open' : 'sc'}>
       {open && (
         <section aria-label="Customer support" className="sc-panel">
           <div className="sc-head">
@@ -139,7 +150,7 @@ export default function SupportChat({ siteName, whatsapp, phoneIntl, phoneDispla
                 <button type="button" onClick={openTawk} className="sc-btn sc-btn--primary sc-wide">
                   <Icon name="chat" size={16} />
                   Live chat
-                  <span className="sc-dot" aria-hidden="true" />
+                  {online && <span className="sc-dot" aria-hidden="true" />}
                 </button>
               )}
               <a href={wa} target="_blank" rel="noopener noreferrer" className="sc-btn">

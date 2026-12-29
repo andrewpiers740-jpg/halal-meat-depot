@@ -585,7 +585,7 @@ if (isVercel) {
     "default-src 'self'",
     "script-src 'self' 'unsafe-inline' https://embed.tawk.to https://*.tawk.to https://cdn.jsdelivr.net",
     "style-src 'self' 'unsafe-inline' https://*.tawk.to https://cdn.jsdelivr.net",
-    "img-src 'self' data: blob: https://*.tawk.to https://*.tawk.link",
+    "img-src 'self' data: blob: https://*.tawk.to https://*.tawk.link https://cdn.jsdelivr.net",
     "font-src 'self' data: https://*.tawk.to",
     "connect-src 'self' https://*.tawk.to wss://*.tawk.to https://cdn.jsdelivr.net",
     "frame-src https://*.tawk.to",
