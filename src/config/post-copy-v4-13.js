@@ -24,25 +24,13 @@ export const POST_COPY_V4_13 = {
     ],
   },
 
+  // Rewritten in full 2026-12-29 (Google: crawled, not indexed): the body is in posts-blog-7/8.js, nothing is added here.
   'what-does-goat-taste-like': {
     title: 'Goat Flesh: What Does Goat Taste Like? A Guide for Beginners',
     seoTitle: 'Goat Flesh: What Does Goat Taste Like? Simple Guide',
-    excerpt: 'Goat flesh explained: what goat tastes like, how it compares with lamb and mutton, the best cuts for beginners and where to buy goat meat near me.',
-    lead: 'Goat flesh is lean, mildly sweet and richer in flavour than lamb, and it is easy to enjoy once you cook it properly.',
-    add: [
-      ['h2', 'Goat meat compared with lamb and mutton'],
-      ['p', 'Goat meat is leaner than lamb, with a deeper flavour and a firmer texture. Goat meat lamb comparisons usually come down to fat: lamb has more, and goat has less, so goat needs moisture. For a detailed comparison, see our guide to [goat meat vs lamb meat](/blog/goat-meat-vs-lamb-meat/). Lamb vs goat meat is also a question of price and availability: check the [lamb vs goat meat](/shop/goat-meat-near-me/) page for what we stock. Goat meat mutton is an expression used in South Asia, where mutton often means goat. In Australia, mutton means older sheep. Both are good slow-cooked.'],
-      ['h2', 'Where to buy goat meat'],
-      ['p', 'Goat meat is not available at every butcher. If you are asking [where to buy goat meat near me](/product/where-to-buy-goat-meat-near-me-shoulder-butterflied/) or [where can i buy goat meat near me](/shop/goat-meat-near-me/), we deliver chilled from Greenacre. You can [buy goat meat near me](/product/buy-goat-meat-near-me-leg-butterflied/) style, searching for [fresh goat meat near me](/product/fresh-goat-meat-near-me-mini-leg-boned-rolled/), or order [diced goat meat near me](/product/diced-goat-meat-near-me-bone/) ready for the pot. The [goat meat near me](/shop/goat-meat-near-me/) category lists every cut, and each is certified halal by Halal Control Australia. For a particular cut, try [goats meat](/product/goats-meat-rolled-loin/) in a rolled loin, [goat meat for sale](/product/goat-meat-for-sale-frenched-rack/) as a frenched rack, or [halal goat meat](/product/halal-goat-meat-full-plate-ribs/) in full plate ribs.'],
-      ...qa('Goat questions for beginners', [
-        ['Is goat meat gamey?', 'Not when it is fresh and well trimmed. It has a stronger flavour than lamb, with a slightly sweet, earthy edge. Marinating helps.'],
-        ['What is the best cut to start with?', 'Bone-in curry cut or diced shoulder for curry, or a leg for roasting. They are forgiving and flavourful.'],
-        ['How long does goat take to cook?', 'Two to three hours for curry pieces on the stove, or about 45 minutes in a pressure cooker.'],
-        ['What spices work best?', 'Cumin, coriander, turmeric, ginger, garlic, cardamom and chilli. Yoghurt marinades tenderise well.'],
-      ]),
-      ['h2', 'Your first goat dish'],
-      ['p', 'Try a simple goat curry. Marinate bone-in pieces in yoghurt, ginger, garlic and spices for a few hours, brown them with onions, add tomatoes and a cup of water, then simmer covered for two to three hours until tender. Serve with rice and a cucumber raita. If you like it, move on to roast leg, biryani and mandi.'],
-    ],
+    excerpt: 'Goat flesh is lean, lightly sweet and earthy. See how it compares with lamb and beef, what causes the goaty smell, and the best first cut and curry to try.',
+    revised: '2026-12-29',
+    add: [],
   },
 
   'goat-shank': {

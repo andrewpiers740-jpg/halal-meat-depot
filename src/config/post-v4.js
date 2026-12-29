@@ -61,6 +61,7 @@ export function applyPostV4(p) {
     kw: v.kw,
     keywords: v.keywords.map(({ kw, intent, vol, kd }) => ({ kw, intent, vol, kd })),
     v4: true,
+    revised: v.revised, // set when a post is rewritten after 2026-11-02
     body,
   }
 }

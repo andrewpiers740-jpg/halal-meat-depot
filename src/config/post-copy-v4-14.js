@@ -2,25 +2,13 @@
 const qa = (title, items) => [['h2', title], ...items.flatMap(([q, a]) => [['h3', q], ['p', a]])]
 
 export const POST_COPY_V4_14 = {
+  // Rewritten in full 2026-12-29 (Google: crawled, not indexed): the body is in posts-blog-7/8.js, nothing is added here.
   'duck-liver-pate': {
-    title: 'Duck Liver Pate vs Foie Gras: A Smooth, Alcohol-Free Pâté Recipe',
+    title: 'Duck Liver Pate vs Foie Gras: Differences and a Baked, Alcohol-Free Recipe',
     seoTitle: 'Duck Liver Pate vs Foie Gras: Easy Alcohol-Free',
-    excerpt: 'Duck liver pate vs foie gras: how they differ, plus an easy, smooth, alcohol-free duck liver pâté recipe and where to buy duck livers and duck meat online.',
-    lead: 'Duck liver pate vs foie gras is a common question, and the answer is mostly about richness and price.',
-    add: [
-      ['h2', 'How pâté and foie gras differ'],
-      ['p', 'Duck liver pâté is made from ordinary duck livers, blended with butter, onion and herbs until smooth. Foie gras is a different product, made from the livers of specially fed ducks or geese, and it is far richer, softer and more expensive. For a family table, a good duck liver pâté gives you a rich, silky spread at a fraction of the cost. Classic recipes use brandy; we use a splash of apple juice or stock and a squeeze of lemon, so the pâté is completely alcohol-free.'],
-      ['h2', 'Buying duck livers and other duck'],
-      ['p', 'You can [buy duck liver](/product/buy-duck-liver/) from us in a 2kg pack, and freeze it in portions. Duck meat is rich and dark, and our [duck meat](/shop/duck-meat/) range also includes a [whole duck](/product/whole-duck-size-20-23/), a [duck breast near me](/product/duck-breast-near-me-fillets/) style fillet, duck legs, mince, rendered fat and bones. If you search for [duck meat near me](/product/duck-meat-near-me-legs/), you will find our legs. Customers ask us to buy duck meat online, buy duck meat or buy duck meat near me, and we deliver chilled across Sydney and Australia-wide. Buying duck meat is as simple as adding it to your cart. People often ask about the best duck meat, and it depends on the dish: a whole bird for roasting, breast for pan-frying, legs for confit. Duck meat cost per kilo is higher than chicken, and each product page shows the pack price and the price per kilo. You will find duck meat for sale in several cuts, and duck meat delivery is available to every state. A [duck for sale](/product/duck-for-sale-whole-wimmera-gold-corn-fed/) whole bird is the classic choice for a feast. If you want to try other offal, you can also [buy beef offals online](/shop/buy-beef-offals-online/), including liver and tongue.'],
-      ...qa('Pâté questions', [
-        ['How do I keep pâté smooth and pink?', 'Cook the livers briefly, just until the outside turns firm and the centre is still slightly pink, then blend them while hot with soft butter. Overcooked liver turns grainy and grey.'],
-        ['Should I soak the livers?', 'Soaking in milk for an hour mellows any bitterness. Pat dry before cooking. Trim any green or bitter bile spots.'],
-        ['How long does it keep?', 'Sealed under a layer of clarified butter, it keeps in the fridge for five to seven days. Without the butter seal, use it within three days. Pâté can be frozen for a month, though the texture softens.'],
-        ['Is it safe in pregnancy?', 'Liver is high in vitamin A, and Food Standards Australia New Zealand advises pregnant women to avoid pâté and liver. Talk to your doctor.'],
-      ]),
-      ['h2', 'Serving pâté'],
-      ['p', 'Serve it at room temperature with toasted bread, crisp crackers, cornichons and a sweet fruit chutney. A handful of rocket and some grapes complete the plate. Spread it thinly, because it is very rich, and bring it out of the fridge 20 minutes before serving.'],
-    ],
+    excerpt: 'Duck liver pate vs foie gras: how each is made, how they taste and why they differ, plus a silky baked duck liver pâté recipe with no alcohol.',
+    revised: '2026-12-29',
+    add: [],
   },
 
   'kangaroo-fillet': {
@@ -64,25 +52,13 @@ export const POST_COPY_V4_14 = {
     ],
   },
 
+  // Rewritten in full 2026-12-29 (Google: crawled, not indexed): the body is in posts-blog-7/8.js, nothing is added here.
   'chicken-liver-pate': {
     title: 'Best Recipe Chicken Liver Pate: Smooth, Easy and Alcohol-Free',
     seoTitle: 'Best Recipe Chicken Liver Pate: Easy and Smooth',
-    excerpt: 'Our best recipe chicken liver pate is smooth, rich and alcohol-free, plus chicken liver vs beef liver and where to buy halal livers and chicken online.',
-    lead: 'This is the best recipe chicken liver pate lovers can make at home: smooth, rich and completely alcohol-free.',
-    add: [
-      ['h2', 'Chicken liver vs beef liver'],
-      ['p', '[Chicken liver vs beef liver](/product/organic-chicken-liver/) is a common question. Chicken liver is milder, softer and creamier, so it is the better choice for pâté. Beef liver is stronger, firmer and more mineral-tasting, which suits frying with onions. [Beef liver versus chicken liver](/product/beef-liver-meat/) also differs in price and size. [Chicken liver versus beef liver](/product/organic-chicken-liver/) for nutrition is a topic for a dietitian, as both are rich in iron and vitamin A. [Chicken vs beef liver](/product/beef-liver-meat/), or beef vs chicken liver, comes down to taste. You can compare them by buying a pack of each: [beef liver meat](/product/beef-liver-meat/) is sold frozen, and [organic chicken liver](/product/organic-chicken-liver/) is sold chilled. Beef liver biotin is a topic people search for; we make no health claims, so check with a health professional.'],
-      ['h2', 'Buying livers and chicken'],
-      ['p', 'Cafés and restaurants can order [bulk chicken livers](/product/organic-chicken-liver/) by the pack. If you want duck liver for a richer pâté, you can buy duck liver near me by ordering online from Greenacre. Browse our offal range: you can [buy beef offals online](/shop/buy-beef-offals-online/) in one order. Chicken necks are another bargain; [chicken necks](/product/chicken-necks/) make excellent stock. For the rest of the week, [chicken for sale](/product/chicken-for-sale-whole-size-15/) as whole birds suits roasting, [bulk chicken](/product/bulk-chicken-drumstick-carton/) in cartons suits families and restaurants, and [halal chicken wings](/product/halal-chicken-wings/) are always popular. All of our [halal chicken](/shop/halal-chicken-near-me/) is certified by Halal Control Australia.'],
-      ...qa('Chicken liver pâté questions', [
-        ['Why is my pâté bitter?', 'Probably green bile spots left on the liver, or overcooked liver. Trim carefully, soak in milk for an hour and cook briefly.'],
-        ['What replaces brandy?', 'A splash of apple juice, verjuice-free stock, or a teaspoon of balsamic vinegar for depth. Thyme and a little lemon also lift the flavour.'],
-        ['How long does it keep?', 'Up to a week under a seal of clarified butter, or three days uncovered. Freeze for up to a month.'],
-        ['Can children eat pâté?', 'Pâté is rich in vitamin A, so serve small portions only. Pregnant women should avoid it.'],
-      ]),
-      ['h2', 'Serving ideas'],
-      ['p', 'Serve warm toast or crackers, with cornichons, onion jam or fig chutney. Pâté is also good in a sandwich with pickled cucumber and lettuce, or on a cheese board. Take it out of the fridge 15 minutes before serving so it softens.'],
-    ],
+    excerpt: 'Our best recipe chicken liver pate is smooth, alcohol-free and cooked to a safe 75°C, with clear steps, quick fixes and three variations.',
+    revised: '2026-12-29',
+    add: [],
   },
 
   'how-to-crumb-chicken': {

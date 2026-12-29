@@ -3996,28 +3996,28 @@ export const NEW_POST_IMAGES = {
    "n": 1,
    "w": 1024,
    "h": 768,
-   "alt": "Chicken Necks, certified halal and delivered by Halal Meat Depot",
+   "alt": "Chicken Livers, certified halal and delivered by Halal Meat Depot",
    "own": true
   },
   {
    "n": 2,
    "w": 1024,
    "h": 768,
-   "alt": "Whole Chickens Size 15, certified halal and delivered by Halal Meat Depot",
+   "alt": "Beef Liver, certified halal and delivered by Halal Meat Depot",
    "own": true
   },
   {
    "n": 3,
    "w": 1024,
    "h": 768,
-   "alt": "Chicken Drumstick Carton, certified halal and delivered by Halal Meat Depot",
+   "alt": "Whole Chickens Size 15, certified halal and delivered by Halal Meat Depot",
    "own": true
   },
   {
    "n": 4,
    "w": 1024,
    "h": 768,
-   "alt": "Chicken Wings, certified halal and delivered by Halal Meat Depot",
+   "alt": "Chicken Necks, certified halal and delivered by Halal Meat Depot",
    "own": true
   }
  ],

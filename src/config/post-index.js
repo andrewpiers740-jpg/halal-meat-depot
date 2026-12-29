@@ -411,7 +411,7 @@ export const POST_INDEX = [
  {
   "slug": "goat-flesh-does-taste-like",
   "title": "Goat Flesh: What Does Goat Taste Like? A Guide for Beginners",
-  "excerpt": "Goat flesh explained: what goat tastes like, how it compares with lamb and mutton, the best cuts for beginners and where to buy goat meat near me.",
+  "excerpt": "Goat flesh is lean, lightly sweet and earthy. See how it compares with lamb and beef, what causes the goaty smell, and the best first cut and curry to try.",
   "kw": "goat flesh"
  },
  {
@@ -434,8 +434,8 @@ export const POST_INDEX = [
  },
  {
   "slug": "duck-liver-pate-vs-foie-gras",
-  "title": "Duck Liver Pate vs Foie Gras: A Smooth, Alcohol-Free Pâté Recipe",
-  "excerpt": "Duck liver pate vs foie gras: how they differ, plus an easy, smooth, alcohol-free duck liver pâté recipe and where to buy duck livers and duck meat online.",
+  "title": "Duck Liver Pate vs Foie Gras: Differences and a Baked, Alcohol-Free Recipe",
+  "excerpt": "Duck liver pate vs foie gras: how each is made, how they taste and why they differ, plus a silky baked duck liver pâté recipe with no alcohol.",
   "kw": "duck liver pate vs foie gras"
  },
  {
@@ -453,7 +453,7 @@ export const POST_INDEX = [
  {
   "slug": "best-recipe-chicken-liver-pate",
   "title": "Best Recipe Chicken Liver Pate: Smooth, Easy and Alcohol-Free",
-  "excerpt": "Our best recipe chicken liver pate is smooth, rich and alcohol-free, plus chicken liver vs beef liver and where to buy halal livers and chicken online.",
+  "excerpt": "Our best recipe chicken liver pate is smooth, alcohol-free and cooked to a safe 75°C, with clear steps, quick fixes and three variations.",
   "kw": "best recipe chicken liver pate"
  },
  {
