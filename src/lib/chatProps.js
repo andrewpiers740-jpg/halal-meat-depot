@@ -5,7 +5,6 @@ import { encodeEmail } from '../components/EmailLink.jsx'
 // out of the browser bundle. The email is passed entity-encoded (project rule: never plain text).
 export const chatProps = {
   siteName: SITE.name,
-  whatsapp: SITE.phoneRaw, // digits only, country code included, no +
   phoneIntl: SITE.phoneRaw, // tel: link uses +<digits>
   phoneDisplay: SITE.phone,
   emailEncoded: encodeEmail(SITE.email),

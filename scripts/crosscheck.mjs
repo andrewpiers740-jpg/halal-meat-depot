@@ -283,15 +283,22 @@ for (const path of pages) {
   check(!badHrefs.length, '5', `${path}: malformed href ${[...new Set(badHrefs)].slice(0, 3).join(', ')}`)
   for (const m of body.matchAll(/href="(\/[^"#]*)"/g)) if (!m[1].startsWith('/_next') && !m[1].startsWith('/api/') && !m[1].startsWith('/chat/')) internalLinks.add(m[1].split('?')[0])
   // compliance
+  if (/href="https:\/\/(wa\.me|api\.whatsapp\.com)/.test(body)) fail('wa', `${path}: direct WhatsApp link; use lib/whatsapp.js so the site name comes first`)
   const lower = body.replace(/<[^>]+>/g, ' ').toLowerCase() + ' ' + blocks.join(' ').toLowerCase()
   for (const t of banned) if (bannedIn(lower, t)) fail('B7', `${path}: banned term "${t}"`)
 }
 
+// Owner rule (2026-12-30): the site name is the first line of every WhatsApp message.
+const WA_FIRST = encodeURIComponent(`*${SITE.name}*\n\n`)
 // ── WhatsApp hand-off (/chat/whatsapp/ is a noindex 200 page that hops to wa.me; wa.me returns 429 to crawlers) ──
 {
   const get = async (u) => { const r = await fetch(BASE + u, { redirect: 'manual' }); return { r, body: await r.text() } }
   const { r, body } = await get('/chat/whatsapp/?text=' + encodeURIComponent('Hi test, '))
-  check(r.status === 200 && /noindex/.test(body) && body.includes('https://wa.me/') && body.includes('text=Hi%20test%2C%20'), 'wa', `/chat/whatsapp/ should be a 200 noindex page pointing at wa.me with the text (got ${r.status})`)
+  check(r.status === 200 && /noindex/.test(body) && body.includes('https://wa.me/') && body.includes(`text=${WA_FIRST}Hi%20test%2C%20`), 'wa', `/chat/whatsapp/ should be a 200 noindex page pointing at wa.me with the text (got ${r.status})`)
+  for (const [q, want] of [['', 'Hi%2C%20'], ['?text=Any%20message', 'Any%20message'], [`?text=${WA_FIRST}Order`, 'Order'], [`?text=${encodeURIComponent(`Hi ${SITE.name}, old link`)}`, 'Hi%2C%20old%20link']]) {
+    const { body: b } = await get('/chat/whatsapp/' + q)
+    check(b.includes(`?text=${WA_FIRST}${want}`), 'wa', `/chat/whatsapp/${q}: the site name must be the first line of the message, once`)
+  }
   const evil = await get('/chat/whatsapp/?text=x&to=https://evil.example')
   check(!evil.body.includes('evil.example'), 'wa', '/chat/whatsapp/ must ignore any destination parameter')
   const robots = await (await fetch(BASE + '/robots.txt')).text()

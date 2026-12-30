@@ -1,6 +1,5 @@
-// WhatsApp links. Two directions, two openers — never mixed up:
-//   customer → business: opens with the greeting "Hi Halal Meat Depot,"
-//   admin → customer:    opens with the bold WA_HEADER
+// WhatsApp links. Owner rule (2026-12-30): EVERY message, in both directions, has the site name (bold WA_HEADER) alone on
+// its first line. Customer messages all pass through /chat/whatsapp/, which applies withSiteName(), so a new link can't miss it.
 import { SITE, REPLY } from '../config/site.js'
 import { money, paymentTermsLines } from './order.js'
 
@@ -12,8 +11,14 @@ export function toWhatsAppNumber(phone) {
   return digits
 }
 
-const waGreeting = () => `Hi ${SITE.name},`
-const buildCustomerText = (body) => [waGreeting(), '', ...(Array.isArray(body) ? body : [body])].join('\n')
+/** Site name first, whatever the message is. Idempotent; an old "Hi Halal Meat Depot," opener (cached pages) becomes "Hi,". */
+export function withSiteName(text) {
+  const t = String(text || '').trimStart()
+  if (t.startsWith(WA_HEADER)) return t
+  const rest = t.startsWith(`Hi ${SITE.name},`) ? `Hi,${t.slice(`Hi ${SITE.name},`.length)}` : t
+  return `${WA_HEADER}\n\n${rest || 'Hi, '}`
+}
+const buildCustomerText = (body) => withSiteName((Array.isArray(body) ? body : [body]).join('\n'))
 const buildAdminText = (body) => [WA_HEADER, '', ...(Array.isArray(body) ? body : [body])].join('\n')
 
 export const hasWhatsApp = () => Boolean(REPLY.channels.whatsapp)
@@ -27,9 +32,9 @@ export function waLink(body) {
   return viaSite(buildCustomerText(body))
 }
 
-// The general chat link — pre-filled greeting, cursor ready.
+// The general chat link — site name, then a greeting with the cursor ready.
 export function waChatLink() {
-  return viaSite(`Hi ${SITE.name}, `)
+  return viaSite(withSiteName('Hi, '))
 }
 
 export function waOrderLink(order) {

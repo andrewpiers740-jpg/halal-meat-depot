@@ -438,7 +438,7 @@ write(pub('.well-known/acp.json'), {
     minimum_order: SITE.minOrder,
     free_shipping_threshold: SITE.freeShipOver,
   },
-  contact: { whatsapp: `https://wa.me/${SITE.phoneRaw}`, email: SITE.email },
+  contact: { whatsapp: `https://wa.me/${SITE.phoneRaw}?text=${encodeURIComponent(`*${SITE.name}*\n\nHi, `)}`, email: SITE.email },
   operator: { legal_name: SITE.legalName, abn: SITE.abn },
   legal: { age_restriction: 'none', region: 'AU', ships_to: 'Australia', product_type: 'Fresh halal meat', compliance: `Certified halal by ${SITE.certifier}` },
 })
@@ -553,7 +553,7 @@ write(
         execute: async function (a) { return go('/search/?q=' + encodeURIComponent(a.query || '')); } },
       { name: 'order_via_whatsapp', description: 'Open WhatsApp with a message to ${SITE.name}. Minimum order $${SITE.minOrder} AUD.',
         inputSchema: { type: 'object', properties: { message: { type: 'string' } } },
-        execute: async function (a) { var t = 'Hi ${SITE.name}, ' + ((a && a.message) || ''); var url = 'https://wa.me/${SITE.phoneRaw}?text=' + encodeURIComponent(t); window.open(url, '_blank'); return { url: url }; } },
+        execute: async function (a) { var url = location.origin + '/chat/whatsapp/?text=' + encodeURIComponent((a && a.message) || ''); window.open(url, '_blank'); return { url: url }; } },
       { name: 'get_wholesale_info', description: 'Open wholesale cartons and account information',
         inputSchema: { type: 'object', properties: {} }, execute: async function () { return go('/halal-meat-manufacturers-wholesale/'); } },
       { name: 'contact', description: 'Open the contact page', inputSchema: { type: 'object', properties: {} },

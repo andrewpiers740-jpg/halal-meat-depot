@@ -15,7 +15,7 @@ import Icon from './Icon'
 const FALLBACK_MS = 8000
 const EVENTS = ['pointerdown', 'keydown', 'touchstart', 'scroll', 'mousemove']
 
-export default function SupportChat({ siteName, whatsapp, phoneIntl, phoneDisplay, emailEncoded, tawk, quick }) {
+export default function SupportChat({ siteName, phoneIntl, phoneDisplay, emailEncoded, tawk, quick }) {
   const pathname = usePathname()
   const isAdmin = Boolean(pathname?.startsWith('/admin'))
   const [open, setOpen] = useState(false)
@@ -95,7 +95,8 @@ export default function SupportChat({ siteName, whatsapp, phoneIntl, phoneDispla
 
   if (isAdmin) return null
 
-  const wa = `https://wa.me/${whatsapp}?text=${encodeURIComponent(`Hi ${siteName}, I have a question.`)}`
+  // Our own hand-off page adds the site name as the first line of the message (lib/whatsapp.js withSiteName).
+  const wa = `/chat/whatsapp/?text=${encodeURIComponent('Hi, I have a question.')}`
   const tel = `tel:+${phoneIntl}`
   // The address arrives entity-encoded (never plain text in the page HTML); it is decoded here, in the browser, and the
   // panel only renders after the visitor opens it.
